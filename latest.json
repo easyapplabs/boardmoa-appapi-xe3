@@ -1,9 +1,9 @@
 {
-  "version": "1.1.21",
-  "date": "2026-11-11",
-  "zip": "releases/appapi-xe3-1.1.21.zip",
-  "sha256": "a557430667f04687320f72466304f363cf0c2ae590b430b2c847ca6e64e138a3",
-  "signature": "hKZZT1hzJ8xL1FNYsRwmqlA//A9jl5R92jOGhOR96zVTe3JSpcFodeyArijMGfNtu7dwewDzuQSWbNbQdb8xVZCjKN6qWjryNDAQrChMvd6Bh9fjcGyelaBpBdIQc4SySWPt7ychJpF9y39PIpzY+15XRTx2uUQ0vT7NJlNFiqDX3K9WU17gMdnWgA8lYvgD5Do3IzfJ/HgXYkyfmm8pgEnWHI7M76vF/O8MkTf3hasmeNWJgk5DGOdb+0UMw+MhUBqpckQfpK34B4Mg2D1QWm0HcOk9HxM0plmJWyt56uBN/QydBLBTNTim4M/JxvUUS56tMV6vE7jAaLzGhZNbIg+iyiRuYqFLLmaSLzwlzGAhaXdlnFsF+GVTkJAZA93HJhsGys8IMBasNi5dg18IFfQDHacqk9qf1GDmgDVA1JXqxlQwjkKZP4fMJGmUD2UIu9x215wul15w/4Auk5vg72h9CfhlGi4tLN1sqDv+za0CvlIgyemkPH93k24met5R",
+  "version": "1.1.22",
+  "date": "2026-11-26",
+  "zip": "releases/appapi-xe3-1.1.22.zip",
+  "sha256": "ebb62aaa7ed7df7f26e71ac690b177e77ee7a2f9f1f7a48c8cab838e6e3eed5d",
+  "signature": "s3t2doI69AheOQKj1IvwZuvkMKbaFY9Uk0H0fGdcLfvITaanYA5Usue1Y0en0o64jOaycNI1cp0Y5aayMeWDbBoD/+XGtDHnCrmR8nmwKHm5IkXzjlZz0zncGd4HG9xhbHT69hjOhATf0YclkoIo4RLIlSqG7vu0n9qbPzVhWNIDrp7nmOhVw8WzD3ASEI7Q0gTCXfvFE3cF0+lPLoILXIkkac0ZI4gIyLSKIzmAJ0gHu4Rg7TxE7ZDLSGFTYizFjLcstQQUqRZvD+E8k3nQcHFBnOQveUtWGJnG3P/laJgcT3u0wdbk6yDCzj1FSWR+zbv8itR5FbNtPuNwELCqFUz1PyBDb5v2UCpZg0fsSM4kz5WBhDhDZprgvAsW4NOHvzGyJR8iG11J1k4dbjdhsnaILOhQkOZxrgHncePtYdSOGFrhNg3p8JK9uRSX+JAEN+6YjS5+wXetro2hj16L4Bzx+pYepYfIWx7J/+NLTM08iuOSPU6FGCIcnUT2Ff+z",
   "min_php": "7.2",
-  "notes": "신고 취소, 신고 거절은 엔진 문구 그대로"
+  "notes": "번호만 올림(다른 엔진용 연결 모듈과 같은 번호)"
 }
