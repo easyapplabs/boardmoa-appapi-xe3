@@ -5,5 +5,5 @@
   "sha256": "ebb62aaa7ed7df7f26e71ac690b177e77ee7a2f9f1f7a48c8cab838e6e3eed5d",
   "signature": "s3t2doI69AheOQKj1IvwZuvkMKbaFY9Uk0H0fGdcLfvITaanYA5Usue1Y0en0o64jOaycNI1cp0Y5aayMeWDbBoD/+XGtDHnCrmR8nmwKHm5IkXzjlZz0zncGd4HG9xhbHT69hjOhATf0YclkoIo4RLIlSqG7vu0n9qbPzVhWNIDrp7nmOhVw8WzD3ASEI7Q0gTCXfvFE3cF0+lPLoILXIkkac0ZI4gIyLSKIzmAJ0gHu4Rg7TxE7ZDLSGFTYizFjLcstQQUqRZvD+E8k3nQcHFBnOQveUtWGJnG3P/laJgcT3u0wdbk6yDCzj1FSWR+zbv8itR5FbNtPuNwELCqFUz1PyBDb5v2UCpZg0fsSM4kz5WBhDhDZprgvAsW4NOHvzGyJR8iG11J1k4dbjdhsnaILOhQkOZxrgHncePtYdSOGFrhNg3p8JK9uRSX+JAEN+6YjS5+wXetro2hj16L4Bzx+pYepYfIWx7J/+NLTM08iuOSPU6FGCIcnUT2Ff+z",
   "min_php": "7.2",
-  "notes": "번호만 올림(다른 엔진용 연결 모듈과 같은 번호)"
+  "notes": "정기 업데이트"
 }
