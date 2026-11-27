@@ -1,9 +1,9 @@
 {
-  "version": "1.1.22",
-  "date": "2026-11-26",
-  "zip": "releases/appapi-xe3-1.1.22.zip",
-  "sha256": "ebb62aaa7ed7df7f26e71ac690b177e77ee7a2f9f1f7a48c8cab838e6e3eed5d",
-  "signature": "s3t2doI69AheOQKj1IvwZuvkMKbaFY9Uk0H0fGdcLfvITaanYA5Usue1Y0en0o64jOaycNI1cp0Y5aayMeWDbBoD/+XGtDHnCrmR8nmwKHm5IkXzjlZz0zncGd4HG9xhbHT69hjOhATf0YclkoIo4RLIlSqG7vu0n9qbPzVhWNIDrp7nmOhVw8WzD3ASEI7Q0gTCXfvFE3cF0+lPLoILXIkkac0ZI4gIyLSKIzmAJ0gHu4Rg7TxE7ZDLSGFTYizFjLcstQQUqRZvD+E8k3nQcHFBnOQveUtWGJnG3P/laJgcT3u0wdbk6yDCzj1FSWR+zbv8itR5FbNtPuNwELCqFUz1PyBDb5v2UCpZg0fsSM4kz5WBhDhDZprgvAsW4NOHvzGyJR8iG11J1k4dbjdhsnaILOhQkOZxrgHncePtYdSOGFrhNg3p8JK9uRSX+JAEN+6YjS5+wXetro2hj16L4Bzx+pYepYfIWx7J/+NLTM08iuOSPU6FGCIcnUT2Ff+z",
+  "version": "1.2.0",
+  "date": "2026-11-27",
+  "zip": "releases/appapi-xe3-1.2.0.zip",
+  "sha256": "8da1337d112bd6d60eba02a5618a85b7d46aa8dd584e3d8026dc095ee8ac087a",
+  "signature": "jdUVpRG4BZ6UWlqd/mv9OcCFG6U+jSxYKmgK8xMvC+8A5046aINzSDvQg3fsaRRaQ1Z57C+l5TTqmZelm2F8Ce9BIK/gpPOj/dkvudXh2leHgu7UUSApA34b+syeoEV45oelafV3j0SFo4rHDEbHPgyEGudYeG8cDUQUuYmHE2FEVn4hL5qkpU+Kl1DVZaELVCo2xaNjpUSZMv0cOfeXt+4VzNLXy4Vhfobsdc2wrYiG0BOjxxkTBYzaEdYJLAo0Fpj0XeGBjg9RbeGZlCwH/WY0/TfaKitpQhIfEFdxIg4fCsnk8boPGNLToyXbls/SWrIwbK01Z1Q46v2gkCavEgQQQZRjgvrtZTOD8+MWtg7ERqE+ls8iWf6l09H26v7pq/hdatJ+AhTNQZ8xshXOuVxEfS7tzIxf8SUc9lL4BtwC/jdGy5//Kmq7B2B08Kat7iwnzBUR1Sj+PaDxTjRlynNMC4NYOciSReyHgnZAak0ML3+1KBd/GIeApg9neTQr",
   "min_php": "7.2",
   "notes": "정기 업데이트"
 }
