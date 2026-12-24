@@ -3,12 +3,11 @@
 스마트폰 게시판 앱 **게시판모아**가 XE3 사이트의 게시판을 읽고 쓸 수 있게 하는 플러그인입니다.
 
 - 앱 받기: [iPhone·iPad (App Store)](https://apps.apple.com/kr/app/id6826114071) · [Android (Google Play)](https://play.google.com/store/apps/details?id=com.easyapplabs.boardmoa)
-- 최신 버전: **1.2.0 (시험판)** · 내려받기: [releases/appapi-xe3-1.2.0.zip](releases/appapi-xe3-1.2.0.zip) · [latest.json](latest.json)
+- 최신 버전: **1.2.0** · 내려받기: [releases/appapi-xe3-1.2.0.zip](releases/appapi-xe3-1.2.0.zip) · [latest.json](latest.json)
 - 설치한 뒤에는 관리 화면(설정 → 플러그인 → 게시판모아 앱 연동 → 설정)의 [업데이트 확인]으로 새 버전을 받습니다.
 - XE 1.11·Rhymix 사이트용 모듈은 [boardmoa-appapi](https://github.com/easyapplabs/boardmoa-appapi) 에 있습니다.
 
 
-> **시험판입니다.** XE3 연동은 아직 시험 중이라 일부 기능만 됩니다.
 > 되는 것: 로그인, 메뉴, 게시판 목록·검색, 새 글 모아 보기, 글·댓글 보기, 첨부 내려받기, 페이지,
 > 글쓰기(사진 포함)·고치기·지우기, 댓글·답글 쓰기·지우기, 추천·비추천, 스크랩(=즐겨찾기), 신고(claim 플러그인),
 > 내가 쓴 글·댓글·스크랩, 닉네임·비밀번호 바꾸기.
